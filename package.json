@@ -1,0 +1,23 @@
+{
+  "name": "design-patern",
+  "private": true,
+  "packageManager": "npm@11.13.0",
+  "workspaces": [
+    "application",
+    "server"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "db:new": "npm run db:new --workspace server --",
+    "db:plan": "npm run db:plan --workspace server",
+    "db:sync": "npm run db:sync --workspace server",
+    "db:seed": "npm run db:seed --workspace server",
+    "db:status": "npm run db:status --workspace server",
+    "db:seed:auth": "npm run db:seed:auth --workspace server"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13"
+  }
+}

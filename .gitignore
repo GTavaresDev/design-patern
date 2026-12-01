@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+.vercel/
+
+# Logs and temporary files
+*.log
+logs/
+.temp/
+.tmp/
+*.pid
+*.pid.lock
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
